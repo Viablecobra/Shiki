@@ -4,10 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "shiki"
-version = "0.1.0"
+version = "0.1.1"
 description = "On-device Breakpad/Crashpad MiniDump (.dmp) crash analyzer for Android ARM64"
 readme = "README.md"
 requires-python = ">=3.8"
+authors = [
+    { name = "VCX" }
+]
 license = "MIT"
 dependencies = []
 
@@ -16,6 +19,11 @@ disasm = ["capstone"]
 
 [project.scripts]
 shiki = "Shiki.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Viablecobra/Shiki"
+Repository = "https://github.com/Viablecobra/Shiki"
+Issues = "https://github.com/Viablecobra/Shiki/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
