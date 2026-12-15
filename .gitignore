@@ -5,3 +5,4 @@ dist/
 *.dmp
 crash.*
 *.bak
+*.json
