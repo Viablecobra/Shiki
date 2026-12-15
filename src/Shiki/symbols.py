@@ -1,5 +1,5 @@
 """Optional symbol maps. File lines: '<hex offset> <name>'.
-Use: -s libminecraftpe.so=syms.txt   (or -s syms.txt for any module)"""
+Use: -s libGame.so=syms.txt   (or -s syms.txt for any module)"""
 import bisect
 
 
