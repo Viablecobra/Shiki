@@ -14,7 +14,7 @@ Sees the exact point where the game died.
     shiki crash.dmp -t           # all threads
     shiki crash.dmp -m           # list modules
     shiki crash.dmp -j           # JSON
-    shiki crash.dmp -s libminecraftpe.so=syms.txt
+    shiki crash.dmp -s libGame.so=syms.txt
 
 `syms.txt` lines: `<hex offset> <name>`
 
